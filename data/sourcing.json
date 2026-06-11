@@ -1,0 +1,34 @@
+{
+  "products": [
+    {
+      "name": "Grass-fed Ground Beef",
+      "brand": "White Oak Pastures",
+      "upc": "WOP-GRASSFED-001",
+      "usda_fdc_id": "174036", 
+      "sourcing_overrides": {
+        "sourcing_quality": 95,
+        "sourcing_reason": "Regenerative agriculture, 100% grass-finished.",
+        "fat_profile_adjustment": 20,
+        "fat_profile_reason": "Grass-finished beef has significantly higher Omega-3s and a superior Omega-6 to Omega-3 ratio.",
+        "citations": [
+          {
+            "id": "c1",
+            "text": "A review of fatty acid profiles and antioxidant content in grass-fed and grain-fed beef",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/20219103/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Conventional Ground Beef",
+      "brand": "Generic Feedlot",
+      "upc": "GEN-CONV-002",
+      "usda_fdc_id": "174036",
+      "sourcing_overrides": {
+        "sourcing_quality": 20,
+        "sourcing_reason": "Conventional feedlot operation, grain-finished.",
+        "citations": []
+      }
+    }
+  ]
+}

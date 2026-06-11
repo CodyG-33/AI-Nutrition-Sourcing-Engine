@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sourcing Intelligence API Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sourcing Intelligence</h1>
+            <p>Score food attributes based on processing, sourcing, and nutrient density.</p>
+        </header>
+
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Search product (e.g. 'Grass-fed Ground Beef' or 'WOP-GRASSFED-001')">
+            <button id="searchBtn">Score Product</button>
+        </div>
+
+        <div id="loading" class="hidden">Analyzing attributes...</div>
+
+        <div id="results" class="hidden">
+            <div class="score-header">
+                <h2 id="productName">Product Name</h2>
+                <div class="main-score-box">
+                    <span class="score-label">Overall Score</span>
+                    <span class="score-value" id="overallScore">--</span>
+                </div>
+                <div class="confidence-box">
+                    <span class="confidence-label">Confidence:</span>
+                    <span class="confidence-value" id="confidenceScore">--</span>%
+                </div>
+            </div>
+
+            <div class="sub-scores-grid">
+                <!-- Processing -->
+                <div class="score-card">
+                    <h3>Processing Level</h3>
+                    <div class="score-row">
+                        <div class="score-bar"><div class="fill" id="processingFill"></div></div>
+                        <span id="processingScore" class="sub-value">--</span>
+                    </div>
+                    <p id="processingReason" class="reason">Reason...</p>
+                </div>
+                
+                <!-- Sourcing -->
+                <div class="score-card">
+                    <h3>Sourcing Quality</h3>
+                    <div class="score-row">
+                        <div class="score-bar"><div class="fill" id="sourcingFill"></div></div>
+                        <span id="sourcingScore" class="sub-value">--</span>
+                    </div>
+                    <p id="sourcingReason" class="reason">Reason...</p>
+                    <div id="sourcingCitations" class="citations"></div>
+                </div>
+
+                <!-- Nutrient -->
+                <div class="score-card">
+                    <h3>Nutrient Density</h3>
+                    <div class="score-row">
+                        <div class="score-bar"><div class="fill" id="nutrientFill"></div></div>
+                        <span id="nutrientScore" class="sub-value">--</span>
+                    </div>
+                    <p id="nutrientReason" class="reason">Reason...</p>
+                </div>
+
+                <!-- Fat Profile -->
+                <div class="score-card">
+                    <h3>Fat Profile</h3>
+                    <div class="score-row">
+                        <div class="score-bar"><div class="fill" id="fatFill"></div></div>
+                        <span id="fatScore" class="sub-value">--</span>
+                    </div>
+                    <p id="fatReason" class="reason">Reason...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

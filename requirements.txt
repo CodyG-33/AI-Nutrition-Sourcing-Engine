@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic>=2.7.0
+pytest
+pytest-asyncio

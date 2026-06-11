@@ -1,0 +1,8 @@
+{
+  "default": {
+    "processing_level": 0.3,
+    "sourcing_quality": 0.4,
+    "nutrient_density": 0.15,
+    "fat_profile": 0.15
+  }
+}
